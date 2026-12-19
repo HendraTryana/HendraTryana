@@ -1,32 +1,39 @@
-# Hi, Hendra here!
+# Hendra Catur Tryana
 
-### Physics Student @ State University of Malang
-*Computational Physics Enthusiast | Linux Tweak-er | Python Developer*
+**Theoretical & Computational Physics — Universitas Negeri Malang**
+
+Undergraduate researcher working at the intersection of *ab initio* condensed matter physics, numerical electrodynamics and relativity, and programmatic tooling on Linux.
 
 ---
 
-## 🛠 Tech Stack & Tools
-- **Languages:** ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=flat-square&logo=lua&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-008080?style=flat-square&logo=latex&logoColor=white)
-- **AI-Powered Workflow:** ![Claude AI](https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=anthropic&logoColor=white) + **Antigravity.nvim** 
-- **Editor:** ![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=flat-square&logo=neovim&logoColor=white) (LazyVim + AI Integrated)
-- **Environment:** ![Ubuntu](https://img.shields.io/badge/Ubuntu-E94333?style=flat-square&logo=ubuntu&logoColor=white) + **Hyprland WM** 🐧
-- **Editor:** ![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=flat-square&logo=neovim&logoColor=white) (LazyVim user)
-- Using **HPC** for heavy computations.
+### Research & Current Work
 
-## Currently Working On
-- **Student Life Management AI:** Developing an AI-powered prototype to help students (especially MIPA faculty) manage their academic schedules, finances, and resources.
-- **Tasknesia:** Contributing as an academic support specialist for academic assistance service.
-- **Physics Simulation:** Solving quantum and relativistic equations using Python.
-- **Dotfiles:** Fine-tuning my Zsh + Hyprland workflow for maximum productivity.
+- **First-Principles Materials Modeling (`DFT+U`)** — Investigating site-selective Sn⁴⁺ doping in normal spinel ZnFe₂O₄ (octahedral preference, local distortion, induced ferrimagnetic half-metallicity, and *n*-type electronic modulation) alongside negative electronic compressibility in monolayer MoS₂ using **Quantum ESPRESSO** on **BRIN Mahameru HPC**.
+- **Computational Electrodynamics** — Vectorized retarded-time Liénard–Wiechert solvers, covariant Lorentz field-tensor invariants, and Gauss–Legendre spherical Poynting-flux quadrature for relativistic point-charge radiation.
+- **Quantum Worldlines & Thermodynamics** — Path Integral Monte Carlo (PIMC) modeling of Feynman worldlines in closed timelike curve geometries, alongside ongoing synthesis in quantum thermodynamics.
+- **Beyond If (Programmatic Media Pipeline)** — Deterministic `1080×1920` @ `30 fps` science visualization pipeline built with `pycairo`, `ffmpeg`, and procedural audio synthesis.
 
-## Let's Connect!
+### Selected Earlier Work
+
+- **Municipal Water Management System (PEMDES)** — Full-stack web administration dashboard, field-officer interface, dynamic tariff engine, and audit logging built during community deployment.
+- **Academic & Web Tooling** — Monetized Telegram bot for automated laboratory data analysis and LaTeX report workflows, Next.js/TypeScript prototypes (`NIBIT`), and a multi-language Fresnel numerical reconstruction benchmark (Fortran 90, AWK, Python).
+
+---
+
+### Environment & Toolchain
+
+| Layer | Setup |
+| :--- | :--- |
+| **OS & Kernel** | Arch Linux (`x86_64`, Linux `7.2`) |
+| **Compositor & DE** | Wayland — GNOME & Hyprland (`waybar`, `rofi`, `swaync`, `matugen`, `wallust`) |
+| **Shell & Terminal** | Fish · Oh My Posh · Kitty (`FantasqueSansM Nerd Font`) |
+| **Editor & IDE** | Neovim (custom Lua + Packer) · Antigravity IDE |
+| **Compute & Languages** | Python (`NumPy`, `Matplotlib`, `Pycairo`) · Fortran 90 · C/C++ · TypeScript · Lua · LaTeX |
+| **Scientific & HPC** | Quantum ESPRESSO · VESTA · BRIN Mahameru HPC · Zotero · Xournal++ · FFmpeg |
+
+---
+
+### Contact
+
+- **Web:** [hendratryy.me](https://hendratryy.me)
 - **Email:** [contact@hendratryy.me](mailto:contact@hendratryy.me)
-- **Website:** [hendratryy.me](https://hendratryy.me)
-
----
-
-### GitHub Activities
-![Hendra's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HendraTryana&theme=tokyonight&hide_border=true)
-
----
-*"In this house, we obey the laws of thermodynamics!"* 
