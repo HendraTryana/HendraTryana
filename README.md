@@ -2,15 +2,15 @@
 
 **Theoretical & Computational Physics — Universitas Negeri Malang**
 
-Undergraduate researcher working at the intersection of *ab initio* condensed matter physics, numerical electrodynamics and relativity, and programmatic tooling on Linux.
+Undergraduate researcher working at the intersection of *ab initio* condensed matter physics, quantum thermodynamics, and programmatic tooling on Linux.
 
 ---
 
 ### Research & Current Work
 
+- **Quantum Thermodynamics** — Exploring open quantum systems, Lindblad master equations, thermal entanglement engines, and entropy production toward undergraduate thesis research.
 - **First-Principles Materials Modeling (`DFT+U`)** — Investigating site-selective Sn⁴⁺ doping in normal spinel ZnFe₂O₄ (octahedral preference, local distortion, induced ferrimagnetic half-metallicity, and *n*-type electronic modulation) alongside negative electronic compressibility in monolayer MoS₂ using **Quantum ESPRESSO** on **BRIN Mahameru HPC**.
-- **Computational Electrodynamics** — Vectorized retarded-time Liénard–Wiechert solvers, covariant Lorentz field-tensor invariants, and Gauss–Legendre spherical Poynting-flux quadrature for relativistic point-charge radiation.
-- **Quantum Worldlines & Thermodynamics** — Path Integral Monte Carlo (PIMC) modeling of Feynman worldlines in closed timelike curve geometries, alongside ongoing synthesis in quantum thermodynamics.
+- **Quantum Worldlines (`CTC-PIMC`)** — Path Integral Monte Carlo modeling of Feynman worldlines in closed timelike curve geometries.
 - **Beyond If (Programmatic Media Pipeline)** — Deterministic `1080×1920` @ `30 fps` science visualization pipeline built with `pycairo`, `ffmpeg`, and procedural audio synthesis.
 
 ### Selected Earlier Work
